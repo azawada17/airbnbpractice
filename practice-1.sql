@@ -4,4 +4,6 @@
 -- | 302750   |
 -- +----------+
 
+SELECT COUNT(DISTINCT id) AS unique_count
+FROM reviews
 
